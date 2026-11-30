@@ -23,10 +23,6 @@
             name: "conf_file"
             default: ".ci/redmine_matrix_job.yaml"
             description: "Regex to select job config file. Do not change it"
-        - string:
-            name: "MAIL_TO"
-            default: "nirni@mellanox.com"
-            description: "Whitespace-separated list of recipient addresses."
 
     wrappers:
         - workspace-cleanup
